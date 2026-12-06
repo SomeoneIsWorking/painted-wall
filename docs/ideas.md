@@ -93,6 +93,7 @@ ecosystem (Bazzite and SteamOS desktop mode, XWayland scaling). Undecided.
 The player again (2026-12-06, Fedora desktop): "Bazzite is really starting to piss me off, I think we
 can make our own Fedora or Catchy distro with KDE or Gnome (I prefer KDE but Gnome is more touch
 friendly and Ally has a touch screen)".
+"Catchy" was autocorrect for Cachy (CachyOS), the player said the same day.
 
 ## Passive stick calibration
 
