@@ -94,6 +94,8 @@ The player again (2026-12-06, Fedora desktop): "Bazzite is really starting to pi
 can make our own Fedora or Catchy distro with KDE or Gnome (I prefer KDE but Gnome is more touch
 friendly and Ally has a touch screen)".
 "Catchy" was autocorrect for Cachy (CachyOS), the player said the same day.
+Asked Fedora or CachyOS, the player chose an immutable base (2026-12-06): "Yea immutable works".
+The desktop is still open: KDE the player's preference, GNOME for touch.
 
 ## Passive stick calibration
 
